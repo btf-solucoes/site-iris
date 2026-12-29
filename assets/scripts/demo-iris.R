@@ -7,20 +7,23 @@ print(anova(modelo_iris))
 library(ggplot2)
 
 grafico_iris <- ggplot(iris, aes(x = Species, y = Petal.Length, fill = Species)) +
-  geom_boxplot(width = 0.55, alpha = 0.25, outlier.shape = NA, colour = "#222222") +
+  geom_boxplot(width = 0.55, alpha = 0.25, outlier.shape = NA, linewidth = 0.3, colour = "#222222") +
   # Observações individuais, sem duplicar os pontos extremos
-  geom_point(aes(fill = after_scale(scales::alpha(fill, 0.48))), shape = 21, colour = "black", stroke = 0.4, size = 2.3,
+  geom_point(aes(fill = after_scale(scales::alpha(fill, 0.48))), shape = 21, colour = "black", stroke = 0.3, size = 2.3,
              position = position_jitter(width = 0.17, height = 0, seed = 42),
              alpha = 1) +
   scale_fill_manual(values = c(
-    setosa = "#7355B2", versicolor = "#699480", virginica = "#6279B3"
+    setosa = "#9279BC", versicolor = "#68A99A", virginica = "#648FC5"
   )) +
   scale_x_discrete(labels = c(
     setosa = "Iris setosa", versicolor = "Iris versicolor", virginica = "Iris virginica"
   )) +
   labs(x = "Espécies", y = "Comprimento da pétala (cm)") +
   theme_classic(base_size = 15) +
-  theme(axis.text.x = element_text(face = "italic", size = 14, colour = "#222222"),
+  theme(axis.text.x = element_text(face = "italic", size = 11.2, colour = "#222222"),
+        axis.title = element_text(size = 13.5),
+        axis.line = element_line(linewidth = 0.3),
+        axis.ticks = element_line(linewidth = 0.3),
         legend.position = "none")
 
 ggsave("iris-comprimento-petala.svg", plot = grafico_iris,
