@@ -31,3 +31,19 @@
 .hero-copy a:focus-visible { outline-color:#fff; }
 @media(min-width:900px) and (min-height:650px) { .iris-hero { padding-top:32px; } .hero-art { width:min(980px,calc(55svh * 1672 / 941),100%); } }
 @media(max-width:480px) { .hero-copy .iris-actions { width:100%; flex-direction:column; align-items:stretch; } .hero-copy .iris-button { min-width:0; } }
+
+/* Capa editorial: imagem original integrada ao fundo, sem recortar a flor. */
+@media(min-width:901px) {
+ #conteudo > .iris-hero { display:flex; align-items:center; min-height:clamp(520px,76svh,760px); padding:clamp(36px,5vw,76px); text-align:left; background:radial-gradient(ellipse at 78% 52%,#102c49 0%,#091827 48%,#081321 100%); }
+ #conteudo .hero-copy { width:51%; margin:0; align-items:flex-start; gap:20px; }
+ #conteudo .hero-copy h1 { font-size:clamp(2.5rem,4.2vw,4.5rem); text-wrap:balance; }
+ #conteudo .hero-description { max-width:580px; }
+ #conteudo .hero-copy .iris-actions { justify-content:flex-start; flex-wrap:wrap; }
+ #conteudo .hero-copy .iris-button { min-width:0; }
+ #conteudo .hero-art { position:absolute; width:76%; right:-13%; top:50%; transform:translateY(-50%); margin:0; z-index:0; pointer-events:none; }
+ #conteudo .hero-art img { width:100%; height:auto; max-height:none; mask-image:radial-gradient(ellipse 66% 67% at 50% 50%,#000 43%,transparent 82%); }
+ #conteudo > .iris-hero::after { content:""; position:absolute; inset:0; z-index:1; pointer-events:none; background:linear-gradient(90deg,#081321 0%,#091827 24%,rgba(9,24,39,.9) 36%,rgba(9,24,39,.18) 56%,transparent 70%); }
+}
+@media(max-width:900px) {
+ #conteudo .hero-art img { mask-image:radial-gradient(ellipse 66% 67% at 50% 50%,#000 45%,transparent 85%); }
+}
