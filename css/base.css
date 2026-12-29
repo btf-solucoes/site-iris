@@ -1,0 +1,21 @@
+@import url("./tokens.css");
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: var(--iris-font); font-size: var(--iris-body); line-height: 1.65; color: var(--iris-text); background: var(--iris-white); }
+h1,h2,h3,p { margin: 0; }
+h1,h2,h3 { line-height: 1.12; letter-spacing: -.035em; font-weight: 600; }
+h1 { font-size: var(--iris-hero); }
+h2 { font-size: var(--iris-heading); }
+h3 { font-size: var(--iris-subheading); }
+img,video,svg { max-width: 100%; }
+img,video { height: auto; }
+a { color: inherit; }
+button,input,textarea,select { font: inherit; }
+:focus-visible { outline: 3px solid #527e91; outline-offset: 4px; }
+.iris-container { width: min(var(--iris-container), calc(100% - 2 * var(--iris-space-4))); margin-inline: auto; }
+.iris-section { padding-block: var(--iris-section); }
+.iris-dark { background: var(--iris-navy); color: var(--iris-white); }
+.iris-light { background: var(--iris-surface); }
+.iris-brand { font-style: italic; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
