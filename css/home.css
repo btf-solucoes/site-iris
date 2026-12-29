@@ -315,3 +315,18 @@ body:has(#conteudo > .iris-hero),#conteudo:has(> .iris-hero),#conteudo > .iris-s
 #conteudo > section.iris-learning .learning-art {width:100%;margin:0;}
 @media(min-width:960px){#conteudo > section.iris-section > .iris-container {column-gap:clamp(24px,4vw,56px);}}
 @media(max-width:600px){#conteudo > section.iris-section {padding-block:24px;}}
+
+/* Stage 4: single interactive product panel, native exclusive accordion. */
+#conteudo .feature-showcase {position:relative;display:grid;gap:0;background:rgba(152,191,204,.22);border-radius:28px;padding:clamp(24px,5vw,64px);}
+.feature-showcase details {border-bottom:1px solid #98bfcc88;padding:18px 0;color:#171b32;}
+.feature-showcase details:last-child {border-bottom:0;}
+.feature-showcase summary {cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:clamp(1rem,1.6vw,1.35rem);font-weight:650;}
+.feature-showcase summary::-webkit-details-marker {display:none;}
+.feature-showcase summary::after {content:"";width:10px;height:10px;border-right:2px solid #36566b;border-bottom:2px solid #36566b;transform:rotate(45deg);flex-shrink:0;}
+.feature-showcase details[open] summary::after {transform:rotate(225deg);}
+.feature-showcase summary:focus-visible {outline:2px solid #36566b;outline-offset:5px;}
+.feature-showcase details p {color:#45566a;line-height:1.6;margin:12px 0 0;}
+.feature-visual svg {display:block;width:100%;height:auto;}
+.feature-visual small {display:block;text-align:center;color:#45566a;font-size:.75rem;margin-top:8px;}
+@media(min-width:850px){#conteudo .feature-showcase {padding-right:54%;min-height:510px;align-content:center;} .feature-showcase .feature-visual {position:absolute;right:3%;width:48%;top:50%;transform:translateY(-50%);}}
+@media(max-width:849px){.feature-showcase .feature-visual {margin-top:20px;}}
