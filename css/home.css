@@ -66,3 +66,11 @@
 .values-center { box-shadow:0 0 22px #c2f5ffbb,0 0 65px #4dc8f099,0 0 100px #4dc8f033; }
 .values-circuit { filter:drop-shadow(0 0 6px #73dfff); }
 }
+
+/* Legibilidade: a iluminação fica nas bordas, nunca sobre os rótulos. */
+.values-petal { color:#f9fbfc; font-size:clamp(16px,1.6vw,19px); line-height:1.4; font-weight:600; text-wrap:balance; text-shadow:0 1px 3px #080f20; background:linear-gradient(135deg,#233b53,#101c30); padding:24px 22px; box-sizing:border-box; }
+.values-center { font-size:21px; line-height:1.25; color:#171B32; text-shadow:none; }
+.values-petal::after { pointer-events:none; opacity:.45; }
+@media(min-width:701px) { .values-petal:nth-of-type(even) {background:linear-gradient(145deg,#2b3e59,#101c30);} }
+@media(max-width:700px) { .values-petal {font-size:16px; min-height:108px; padding:18px 12px;} }
+@media(max-width:380px) { .values-flower {grid-template-columns:1fr;} }
