@@ -178,3 +178,21 @@
  #conteudo > .iris-section .intro-heading h2 { font-size:clamp(1.85rem,7vw,2.75rem); }
  #conteudo > .iris-intro .intro-card,#conteudo > .iris-features .feature-card,#conteudo > .iris-demo .demo-card { padding:22px 0; }
 }
+
+/* 11.4 — Composições editoriais alternadas, sem alterar a ordem semântica. */
+@media(min-width:960px) {
+ #conteudo > .iris-intro > .iris-container {display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);column-gap:clamp(40px,7vw,100px);align-items:center;}
+ #conteudo > .iris-intro .intro-heading {grid-column:1;grid-row:1;text-align:left;margin:0;}
+ #conteudo > .iris-intro .intro-grid {grid-column:2;grid-row:1 / span 2;grid-template-columns:1fr;}
+ #conteudo > .iris-intro .intro-link {grid-column:1;justify-self:start;align-self:start;}
+ #conteudo > .iris-demo > .iris-container {display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);column-gap:clamp(32px,5vw,72px);align-items:center;}
+ #conteudo > .iris-demo .intro-heading {grid-column:2;grid-row:1;text-align:left;margin:0;}
+ #conteudo > .iris-demo .demo-real-figure {grid-column:1;grid-row:1 / span 3;align-self:center;}
+ #conteudo > .iris-demo .demo-grid {grid-column:2;grid-row:2;grid-template-columns:1fr;}
+ #conteudo > .iris-demo .demo-card {padding:16px 0;gap:8px;}
+ #conteudo > .iris-demo .features-link {grid-column:2;grid-row:3;justify-self:start;}
+ #conteudo > .iris-learning > .iris-container {display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);column-gap:clamp(24px,4vw,64px);align-items:center;}
+ #conteudo > .iris-learning .intro-heading {grid-column:1;grid-row:1;text-align:left;margin:0;}
+ #conteudo > .iris-learning .learning-grid {grid-column:1;grid-row:2;grid-template-columns:1fr;}
+ #conteudo > .iris-learning .learning-art {grid-column:2;grid-row:1 / span 2;}
+}
