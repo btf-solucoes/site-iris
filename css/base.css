@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap");
 @import url("./tokens.css");
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; font-family: var(--iris-font); font-size: var(--iris-body); line-height: 1.65; color: var(--iris-text); background: var(--iris-white); }
