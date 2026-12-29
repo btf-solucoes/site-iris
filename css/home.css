@@ -188,3 +188,12 @@ body {background:#f9fbfc;}
 /* Apenas o H2 fica fora do painel; a descrição e a etiqueta permanecem dentro. */
 #conteudo > section.iris-section > h2.standalone-title {background:transparent;color:#171b32;text-align:left;margin:0 auto 20px;padding:16px 0 0;border-radius:0;}
 @media(max-width:600px){#conteudo > section.iris-section > h2.standalone-title {margin-bottom:16px;padding-top:8px;}}
+
+/* Rodapé compartilhado: painel compacto e flutuante. */
+body > footer.site-footer.iris-footer-final {background:#f9fbfc;border:0;padding:0;margin:24px 0;}
+body > footer.iris-footer-final > .iris-container {background:radial-gradient(ellipse at 15% 0%,#29465f,#171b32 75%);border-radius:28px;padding:clamp(20px,3vw,36px);}
+.iris-footer-final .footer-main {gap:24px;font-size:.875rem;}
+.iris-footer-final .footer-main nav,.iris-footer-final .footer-identity {gap:8px;}
+.iris-footer-final .footer-main h2 {font-size:.9rem;}
+.iris-footer-final .footer-signature {margin-top:20px;padding-top:14px;font-size:.78rem;}
+@media(max-width:600px){body > footer.site-footer.iris-footer-final {margin:16px 0;}body > footer.iris-footer-final > .iris-container {border-radius:20px;}.iris-footer-final .footer-main {gap:20px;}}
