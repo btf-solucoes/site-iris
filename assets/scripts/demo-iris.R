@@ -23,6 +23,7 @@ grafico_iris <- ggplot(iris, aes(x = Species, y = Petal.Length, fill = Species))
   scale_x_discrete(labels = c(
     setosa = "Iris setosa", versicolor = "Iris versicolor", virginica = "Iris virginica"
   )) +
+  scale_y_continuous(breaks = seq(1, 7, by = 1)) +
   labs(x = "Espécies", y = "Comprimento da pétala (cm)") +
   theme_classic(base_size = 15) +
   theme(axis.text.x = element_text(face = "italic", size = 11.2, colour = "#222222"),
