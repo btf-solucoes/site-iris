@@ -17,3 +17,21 @@
 /* Impede qualquer fundo escuro externo, inclusive estilos herdados. */
 #conteudo > section.inner-hero.iris-dark {background:#f9fbfc !important;background-image:none !important;}
 #conteudo > section.inner-hero.iris-dark > .iris-container {background:radial-gradient(ellipse at 75% 25%,#426d89,#253c58 40%,#171b32 85%) !important;}
+
+/* Refinamento mobile das páginas internas. */
+@media(max-width:600px){
+ #conteudo > section.inner-hero > .iris-container {padding:24px 16px;gap:14px;}
+ #conteudo .inner-hero p {font-size:15px;line-height:1.55;}
+ #conteudo .inner-hero .iris-eyebrow {font-size:11px;}
+ #conteudo .inner-hero .iris-button {max-width:100%;min-height:44px;padding:10px 16px;text-align:center;}
+ #conteudo :is(.tutorial-grid,.library-grid,.subscription-grid) {grid-template-columns:minmax(0,1fr);gap:12px;}
+ #conteudo .library-invite {grid-template-columns:minmax(0,1fr);gap:16px;padding:16px;}
+ #conteudo .library-invite img {max-width:100px;margin-inline:auto;}
+ #conteudo .library-invite .iris-button {text-align:center;}
+ #conteudo .demo-steps details {padding:12px;}
+ #conteudo .demo-steps summary {min-height:44px;align-content:center;}
+ #conteudo .demo-steps pre {font-size:12px;max-width:100%;overflow-x:auto;}
+ #conteudo .subscription-card h3 {font-size:1.5rem;}
+ #conteudo .tutorial-copy {padding:16px;}
+ #conteudo :is(.news-entry,.subscription-card,.library-invite,.tutorial-card) {min-width:0;overflow-wrap:break-word;}
+}
