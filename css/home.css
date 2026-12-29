@@ -358,3 +358,13 @@ body:has(#conteudo > .iris-hero),#conteudo:has(> .iris-hero),#conteudo > .iris-s
 /* Preserve the original luminous flower, without cropping its petals. */
 #conteudo > section.iris-hero .hero-art {aspect-ratio:1672/941;background:#071829;box-shadow:0 0 30px #98bfcc66;}
 #conteudo > section.iris-hero .hero-art img {object-fit:contain;filter:none;}
+
+/* Final contrast and responsive safeguards for the light hero. */
+#conteudo > section.iris-hero .hero-copy h1 {color:#171b32;}
+#conteudo > section.iris-hero .hero-copy p,#conteudo > section.iris-hero .hero-copy .iris-eyebrow,#conteudo > section.iris-hero .hero-discover {color:#36566b;}
+#conteudo > section.iris-hero .hero-copy .iris-button--outline {color:#171b32;border-color:#58788b;}
+#conteudo > section.iris-hero .hero-copy a:focus-visible {outline-color:#36566b;}
+#conteudo > section.iris-hero .hero-art img {max-height:none;opacity:1;transform:none;object-fit:contain;}
+#conteudo > section.iris-hero .hero-copy,#conteudo > section.iris-hero .hero-art {min-width:0;}
+#conteudo > section.iris-section .journey-note,#conteudo > section.iris-section .journey-step p {color:#45566a;}
+@media(max-width:480px){#conteudo > section.iris-hero .hero-copy .iris-actions {width:100%;}#conteudo > section.iris-hero .hero-copy .iris-button {min-width:0;}}
