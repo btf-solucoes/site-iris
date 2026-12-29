@@ -135,3 +135,28 @@
 @media(max-width:680px){.learning-art::before{filter:blur(24px);}}
 
 .demo-real-figure {margin:0 auto;width:min(100%,760px);padding:clamp(16px,3vw,32px);background:#fff;border:1px solid #c9dce4;border-radius:12px;box-shadow:0 10px 32px #365d7015;}.demo-real-figure img{display:block;width:100%;height:auto;}.demo-real-figure figcaption{font-size:.9rem;color:#435366;margin-top:16px;}.demo-real-figure a{color:#365d70;font-weight:600;}
+
+/* 11.1 — Fluxo editorial contínuo, exclusivo da página inicial. */
+#conteudo:has(> .iris-hero) { background:#071829; }
+#conteudo > .iris-section { position:relative; isolation:isolate; padding-block:clamp(96px,12vw,176px); }
+#conteudo > .iris-section > .iris-container { position:relative; z-index:1; }
+#conteudo > .iris-hero { background:radial-gradient(ellipse at 50% 65%,#102c49 0%,transparent 65%),linear-gradient(180deg,#050f20 0%,#071829 88%,#10243a 100%); }
+#conteudo > .iris-intro { background:linear-gradient(180deg,#10243a 0%,#b9d4e0 12%,#f9fbfc 25%,#f9fbfc 78%,#dcebf1 100%); }
+#conteudo > .iris-journey { background:radial-gradient(ellipse at 75% 48%,#345c77 0%,transparent 60%),linear-gradient(180deg,#dcebf1 0%,#263e55 16%,#171b32 32%,#171b32 78%,#29465f 100%); }
+#conteudo > .iris-features { background:linear-gradient(180deg,#29465f 0%,#c8dfe8 12%,#f9fbfc 24%,#f9fbfc 80%,#dcebf1 100%); }
+#conteudo > .iris-values { background:radial-gradient(ellipse at 50% 54%,#315c79 0%,transparent 58%),linear-gradient(180deg,#dcebf1 0%,#253e58 15%,#171b32 32%,#171b32 80%,#29465f 100%); }
+#conteudo > .iris-demo { background:linear-gradient(180deg,#29465f 0%,#d9edf5 12%,#f9fbfc 24%,#f9fbfc 80%,#dcebf1 100%); }
+#conteudo > .iris-learning { background:radial-gradient(ellipse at 50% 48%,#35496b 0%,transparent 60%),linear-gradient(180deg,#dcebf1 0%,#253c58 15%,#171b32 32%,#171b32 80%,#29465f 100%); }
+#conteudo > .iris-plans { background:linear-gradient(180deg,#29465f 0%,#d7edf4 14%,#f9fbfc 28%,#f9fbfc 76%,#29465f 100%); }
+#conteudo:has(> .iris-hero) + .iris-footer-final { background:radial-gradient(ellipse at 15% 0%,#29465f,transparent 70%),linear-gradient(#29465f,#171b32 65%); }
+/* Keep gradients in dedicated empty space, away from text. */
+#conteudo > .iris-section { background-size:100% 100%; }
+#conteudo > .iris-intro,#conteudo > .iris-features,#conteudo > .iris-demo,#conteudo > .iris-plans { background:linear-gradient(180deg,#29465f 0,#e1eef3 55px,#f9fbfc 100px,#f9fbfc calc(100% - 100px),#e1eef3 calc(100% - 55px),#29465f 100%); }
+#conteudo > .iris-journey,#conteudo > .iris-values,#conteudo > .iris-learning { background:radial-gradient(ellipse at 50% 50%,#31536e,transparent 65%),linear-gradient(180deg,#29465f,#171b32 100px,#171b32 calc(100% - 100px),#29465f); }
+#conteudo > .iris-hero { background:radial-gradient(ellipse at 50% 65%,#102c49 0%,transparent 65%),linear-gradient(180deg,#050f20,#071829 80%,#29465f); }
+#conteudo > .iris-section { padding-block:clamp(110px,16vw,220px); }
+@media(max-width:700px) {
+ #conteudo > .iris-section { padding-block:100px; }
+ #conteudo > .iris-intro,#conteudo > .iris-features,#conteudo > .iris-demo,#conteudo > .iris-plans { background:linear-gradient(180deg,#29465f 0,#f9fbfc 76px,#f9fbfc calc(100% - 76px),#29465f 100%); }
+ #conteudo > .iris-journey,#conteudo > .iris-values,#conteudo > .iris-learning { background:radial-gradient(ellipse at center,#31536e,transparent 65%),linear-gradient(180deg,#29465f,#171b32 76px,#171b32 calc(100% - 76px),#29465f); }
+}
