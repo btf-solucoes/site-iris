@@ -89,3 +89,17 @@
 .demo-tag {color:#365d70;font-size:.85rem;font-weight:600;}
 .demo-card p {color:#435366;}
 @media(max-width:760px) {.demo-grid {grid-template-columns:1fr;}}
+
+/* Luz ambiente: concentrada atrás da composição, sem reduzir contraste dos textos. */
+.iris-values {background:radial-gradient(ellipse at 50% 52%,#315c79 0%,#223c58 36%,#171b32 82%);}
+.values-flower {background:radial-gradient(ellipse at center,#55bce744,transparent 73%);}
+.iris-demo {background:radial-gradient(ellipse at 50% 0%,#d9edf5 0%,#f9fbfc 72%);}
+.iris-learning {background:radial-gradient(ellipse at 50% 0%,#31556e,#171b32 78%);}
+.iris-learning .intro-heading p {color:#e0eff5;}
+.iris-learning .intro-heading .iris-eyebrow {color:#98bfcc;}
+.iris-learning .iris-stack {gap:32px;}
+.learning-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;}
+.learning-card {display:grid;gap:16px;padding:clamp(24px,4vw,40px);background:#17283e;border:1px solid #98bfcc88;border-radius:12px;box-shadow:0 0 24px #98bfcc15;}
+.learning-card p {color:#e0eff5;}
+.learning-card a {color:#c4e8f1;font-weight:600;text-underline-offset:4px;}
+@media(max-width:680px) {.learning-grid {grid-template-columns:1fr;}}
