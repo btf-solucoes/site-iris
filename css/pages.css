@@ -35,3 +35,10 @@
  #conteudo .tutorial-copy {padding:16px;}
  #conteudo :is(.news-entry,.subscription-card,.library-invite,.tutorial-card) {min-width:0;overflow-wrap:break-word;}
 }
+
+/* Ondas luminosas decorativas, sem alterar o fundo externo. */
+#conteudo > section.inner-hero.iris-dark > .iris-container {position:relative;isolation:isolate;overflow:hidden;text-align:left;align-items:flex-start;background:radial-gradient(ellipse at 85% 55%,#103c58,#081827 68%) !important;}
+#conteudo .inner-hero .iris-container > :not(.iris-lightwaves){position:relative;z-index:1;max-width:58%;}
+#conteudo .inner-hero .iris-button{align-self:flex-start;}
+#conteudo .inner-hero .iris-lightwaves{position:absolute;right:0;top:0;width:65%;height:100%;z-index:0;pointer-events:none;mask-image:linear-gradient(90deg,transparent,#000 35%);}
+@media(max-width:760px){#conteudo .inner-hero .iris-container > :not(.iris-lightwaves){max-width:100%;}#conteudo .inner-hero .iris-lightwaves{width:100%;opacity:.3;mask-image:linear-gradient(90deg,transparent,#000 75%);}}
