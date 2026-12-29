@@ -290,3 +290,13 @@ body:has(#conteudo > .iris-hero),#conteudo:has(> .iris-hero),#conteudo > .iris-s
 #conteudo > section.iris-section .intro-heading h2 {color:#171b32;}
 #conteudo > section.iris-section .intro-heading .iris-eyebrow {color:#36566b;}
 #conteudo > section.iris-section .intro-heading p {color:#45566a;}
+
+/* Stage 2: consistent translucent panels and compact spacing. */
+#conteudo > section.iris-section :is(.intro-card,.feature-card,.demo-card,.learning-card,.journey-steps details,.plans-preview,.demo-real-figure) {
+ background:rgba(152,191,204,.22); border:0; border-radius:28px; box-shadow:none; padding:clamp(20px,3vw,36px); color:#171b32;
+}
+#conteudo > section.iris-section :is(.intro-grid,.features-grid,.demo-grid,.learning-grid,.journey-steps) {gap:clamp(12px,2vw,24px);}
+#conteudo > section.iris-section > .iris-container {gap:clamp(20px,3vw,40px);}
+#conteudo > section.iris-section :is(.intro-card,.feature-card,.demo-card,.learning-card) h3 {color:#171b32;}
+#conteudo > section.iris-section :is(.intro-card,.feature-card,.demo-card,.learning-card) p {color:#45566a;}
+@media(max-width:600px){#conteudo > section.iris-section :is(.intro-card,.feature-card,.demo-card,.learning-card,.journey-steps details,.plans-preview,.demo-real-figure){border-radius:20px;padding:20px;}}
