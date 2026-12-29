@@ -1,0 +1,3 @@
+const canvas=document.querySelector('.hero-particles');
+if(canvas && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+const ctx=canvas.getContext('2d');if(ctx){let w,h;const pts=Array.from({length:100},()=>({x:Math.random(),y:Math.random(),r:.4+Math.random()*1.6,s:.00003+Math.random()*.00007}));function resize(){w=canvas.width=canvas.clientWidth;h=canvas.height=canvas.clientHeight;}resize();window.addEventListener('resize',resize);function draw(t){ctx.clearRect(0,0,w,h);for(const p of pts){ctx.fillStyle='rgba(152,191,204,.45)';ctx.beginPath();ctx.arc(p.x*w,((p.y+t*p.s)%1)*h,p.r,0,Math.PI*2);ctx.fill();}requestAnimationFrame(draw);}requestAnimationFrame(draw);}}
