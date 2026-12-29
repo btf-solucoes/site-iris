@@ -8,13 +8,3 @@
 .subscription-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:960px;width:100%;margin-inline:auto;}.subscription-card{display:grid;align-content:start;gap:18px;padding:clamp(24px,4vw,44px);background:#fff;border:1px solid #a8c8d4;border-radius:16px;box-shadow:0 12px 36px #365d7012;}.subscription-card h3{font-size:clamp(1.8rem,3vw,2.6rem);}.subscription-card p,.subscription-card li{color:#435366;}.subscription-card .iris-eyebrow{color:#365d70;}.subscription-card ul{padding-inline-start:20px;margin:0;}.subscription-status{border-top:1px solid #dce5e9;padding-top:14px;font-size:.9rem;}@media(max-width:680px){.subscription-grid{grid-template-columns:1fr;}}
 
 .news-entry{display:grid;gap:16px;width:100%;max-width:900px;margin-inline:auto;padding:clamp(24px,4vw,40px);background:linear-gradient(125deg,#e3f1f6,#fff 70%);border:1px solid #c9dce4;border-radius:16px;}.news-entry .iris-eyebrow{color:#365d70;}.news-entry p{color:#435366;}.news-entry h3{color:#171b32;}
-
-/* Shared light editorial identity; technological artwork retains its dark luminous contrast. */
-body {background:#f9fbfc;color:#171b32;}
-#conteudo > section.iris-section.inner-hero {background:rgba(152,191,204,.22);color:#171b32;border-radius:28px;width:calc(100% - 32px);max-width:1440px;margin:16px auto 0;padding-block:clamp(40px,6vw,80px);}
-#conteudo > section.inner-hero p,#conteudo > section.inner-hero .iris-eyebrow {color:#36566b;}
-#conteudo > section.iris-section:not(.inner-hero) {background:#f9fbfc;color:#171b32;padding-block:clamp(24px,3.5vw,48px);}
-#conteudo :is(.tutorial-card,.library-invite,.subscription-card,.news-entry,.demo-steps details) {background:rgba(152,191,204,.22);border:0;border-radius:28px;box-shadow:none;}
-#conteudo .tutorial-art {background:radial-gradient(ellipse at 50% 30%,#426d89,#171b32 85%);}
-#conteudo .inner-hero .iris-button--outline {color:#171b32;border-color:#58788b;}
-@media(max-width:600px){#conteudo > section.iris-section.inner-hero {width:calc(100% - 20px);border-radius:20px;}#conteudo :is(.tutorial-card,.library-invite,.subscription-card,.news-entry,.demo-steps details){border-radius:20px;}}
