@@ -165,3 +165,12 @@ body {background:#f9fbfc;}
 #conteudo > section.iris-section {padding-block:0;margin-block:24px 0;}
 #conteudo > section.iris-section:last-child {margin-bottom:24px;}
 @media(max-width:600px){#conteudo > section.iris-section {margin-top:16px;}#conteudo > section.iris-section:last-child {margin-bottom:16px;}}
+
+/* Jornada: contraste e alinhamento uniforme dos cinco cartões. */
+#conteudo .journey-steps {align-items:stretch;}
+#conteudo .journey-step {background:#fff;border:1px solid #98bfcc;border-radius:12px;color:#171b32;}
+#conteudo .journey-step summary {display:grid;grid-template-rows:auto 3em auto;gap:10px;line-height:1.5;}
+#conteudo .journey-step[open] {background:#d1e3e9;border-color:#527e91;}
+#conteudo .journey-step summary::after {color:#36566b;font-weight:700;}
+#conteudo .journey-step p {color:#36475b;}
+@media(max-width:520px){#conteudo .journey-step summary {grid-template-rows:auto auto auto;}}
