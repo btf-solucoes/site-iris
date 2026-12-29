@@ -354,3 +354,7 @@ body:has(#conteudo > .iris-hero),#conteudo:has(> .iris-hero),#conteudo > .iris-s
 #conteudo > section.iris-hero .hero-particles {opacity:.2;z-index:1;}
 #conteudo > section.iris-hero .hero-discover {position:static;grid-column:1/-1;justify-self:center;display:flex;align-items:center;gap:8px;}
 @media(max-width:850px){#conteudo > section.iris-hero {grid-template-columns:1fr;padding:28px 20px;text-align:center;}#conteudo > section.iris-hero .hero-copy {align-items:center;text-align:center;}#conteudo > section.iris-hero .hero-copy .iris-actions {justify-content:center;}#conteudo > section.iris-hero .hero-art {aspect-ratio:1672/941;}#conteudo > section.iris-hero h1 {font-size:clamp(2.7rem,9vw,4.5rem);}}
+
+/* Preserve the original luminous flower, without cropping its petals. */
+#conteudo > section.iris-hero .hero-art {aspect-ratio:1672/941;background:#071829;box-shadow:0 0 30px #98bfcc66;}
+#conteudo > section.iris-hero .hero-art img {object-fit:contain;filter:none;}
