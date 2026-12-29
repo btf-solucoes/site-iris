@@ -300,3 +300,18 @@ body:has(#conteudo > .iris-hero),#conteudo:has(> .iris-hero),#conteudo > .iris-s
 #conteudo > section.iris-section :is(.intro-card,.feature-card,.demo-card,.learning-card) h3 {color:#171b32;}
 #conteudo > section.iris-section :is(.intro-card,.feature-card,.demo-card,.learning-card) p {color:#45566a;}
 @media(max-width:600px){#conteudo > section.iris-section :is(.intro-card,.feature-card,.demo-card,.learning-card,.journey-steps details,.plans-preview,.demo-real-figure){border-radius:20px;padding:20px;}}
+
+/* Stage 3: compact editorial rhythm; remove leftover sticky and oversized gaps. */
+#conteudo > section.iris-section {padding-block:clamp(24px,3.5vw,48px);}
+#conteudo > section.iris-section > .iris-container {row-gap:clamp(16px,2vw,28px);}
+#conteudo > section.iris-section .intro-heading {gap:10px;}
+#conteudo > section.iris-section .intro-heading h2 {margin-block:0;line-height:1.12;}
+#conteudo > section.iris-section .intro-heading p {margin-block:0;}
+#conteudo > section.iris-section .iris-actions {margin-block:0;}
+#conteudo > section.iris-section .journey-step summary {padding:0;gap:8px;}
+#conteudo > section.iris-section .journey-step p {padding:12px 0 0;}
+#conteudo > section.iris-section .values-flower {margin-top:0;}
+#conteudo > section.iris-demo .demo-real-figure,#conteudo > section.iris-learning .learning-art {position:relative;top:auto;align-self:center;}
+#conteudo > section.iris-learning .learning-art {width:100%;margin:0;}
+@media(min-width:960px){#conteudo > section.iris-section > .iris-container {column-gap:clamp(24px,4vw,56px);}}
+@media(max-width:600px){#conteudo > section.iris-section {padding-block:24px;}}
