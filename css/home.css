@@ -103,3 +103,15 @@
 .learning-card p {color:#e0eff5;}
 .learning-card a {color:#c4e8f1;font-weight:600;text-underline-offset:4px;}
 @media(max-width:680px) {.learning-grid {grid-template-columns:1fr;}}
+
+/* Convite comercial, sem preços ou condições ainda não homologados. */
+.iris-plans {background:radial-gradient(ellipse at 50% 0%,#d7edf4,#f9fbfc 76%);color:#171b32;}
+.iris-plans .iris-stack {gap:32px;}
+.plans-preview {display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:32px;padding:clamp(24px,5vw,56px);border:1px solid #a8c8d4;border-radius:18px;background:#fff;box-shadow:0 12px 40px #365d7012;}
+.plans-preview > div {display:grid;gap:16px;}
+.plans-preview .iris-eyebrow {color:#365d70;}
+.plans-preview h3 {font-size:clamp(1.6rem,3vw,2.5rem);}
+.plans-preview p:not(.iris-eyebrow) {color:#435366;}
+.plans-action {text-align:center;}
+.plans-action p {font-size:.85rem;}
+@media(max-width:720px) {.plans-preview {grid-template-columns:1fr;}}
