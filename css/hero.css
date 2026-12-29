@@ -12,7 +12,7 @@
 /* Integra a fotografia conceitual ao fundo sem cortar a flor. */
 .iris-hero { background:radial-gradient(ellipse at 50% 70%,#102c49 0%,#071829 48%,#050f20 100%); }
 .hero-art { width:min(980px,100%); isolation:isolate; }
-.hero-art img { width:100%; height:auto; max-height:none; aspect-ratio:1648/928; object-fit:contain; filter:none; mask-image:radial-gradient(ellipse 69% 70% at 50% 48%,#000 55%,transparent 100%); animation:iris-glow 9s ease-in-out infinite alternate; }
+.hero-art img { width:100%; height:auto; max-height:none; aspect-ratio:1672/941; object-fit:contain; filter:none; mask-image:radial-gradient(ellipse 69% 70% at 50% 48%,#000 55%,transparent 100%); animation:iris-glow 9s ease-in-out infinite alternate; }
 .hero-art::before { content:""; position:absolute; inset:12% 18%; z-index:-1; background:radial-gradient(ellipse,#1685cf33,transparent 70%); filter:blur(24px); pointer-events:none; }
 .hero-particles { z-index:1; opacity:.55; }
 @keyframes iris-glow { from { opacity:.94; transform:scale(.99); } to { opacity:1; transform:scale(1.01); } }
@@ -29,5 +29,5 @@
 .hero-copy .iris-button--outline { border-color:#98bfcc80; }
 .hero-copy .iris-button--outline:hover { background:#98bfcc18; }
 .hero-copy a:focus-visible { outline-color:#fff; }
-@media(min-width:900px) and (min-height:650px) { .iris-hero { padding-top:32px; } .hero-art { width:min(980px,calc(55svh * 1.775),100%); } }
+@media(min-width:900px) and (min-height:650px) { .iris-hero { padding-top:32px; } .hero-art { width:min(980px,calc(55svh * 1672 / 941),100%); } }
 @media(max-width:480px) { .hero-copy .iris-actions { width:100%; flex-direction:column; align-items:stretch; } .hero-copy .iris-button { min-width:0; } }
