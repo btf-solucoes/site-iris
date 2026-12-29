@@ -197,3 +197,47 @@ body > footer.iris-footer-final > .iris-container {background:radial-gradient(el
 .iris-footer-final .footer-main h2 {font-size:.9rem;}
 .iris-footer-final .footer-signature {margin-top:20px;padding-top:14px;font-size:.78rem;}
 @media(max-width:600px){body > footer.site-footer.iris-footer-final {margin:16px 0;}body > footer.iris-footer-final > .iris-container {border-radius:20px;}.iris-footer-final .footer-main {gap:20px;}}
+
+/* Responsividade compartilhada — desktop permanece intacto. */
+@media(max-width:1050px){
+ .site-nav nav.is-open {gap:4px;}
+ .site-nav nav > a,.site-nav nav > details,.site-nav nav summary {width:100%;}
+ .site-nav nav a,.site-nav nav summary {display:flex;align-items:center;min-height:44px;}
+ .nav-toggle {min-height:44px;min-width:44px;}
+}
+@media(max-width:850px){
+ #conteudo .values-flower {height:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+ #conteudo .values-center,#conteudo .values-petal {position:relative;inset:auto;transform:none;width:auto;height:auto;min-height:88px;border-radius:16px;padding:16px 10px;font-size:15px;}
+ #conteudo .values-center {grid-column:1/-1;min-height:76px;}
+ #conteudo .values-circuit {display:none;}
+}
+@media(max-width:600px){
+ :root {--iris-space-4:12px;--iris-hero:clamp(1.85rem,7.5vw,2.6rem);--iris-heading:clamp(1.5rem,6vw,2rem);}
+ body {font-size:16px;}
+ .site-nav {min-height:64px;gap:12px;}
+ .site-brand {font-size:1.65rem;}
+ .site-brand::before {width:34px;height:34px;}
+ #conteudo > .iris-hero {min-height:0;padding:28px 0 16px;}
+ #conteudo .hero-copy h1 {font-size:clamp(1.9rem,8vw,2.7rem);}
+ #conteudo .hero-copy {gap:14px;}
+ #conteudo .hero-description {font-size:15px;line-height:1.55;}
+ #conteudo .hero-art {width:100%;}
+ #conteudo .hero-copy .iris-actions {width:100%;flex-direction:column;align-items:stretch;}
+ #conteudo .hero-copy .iris-button {min-width:0;min-height:44px;}
+ #conteudo > section.iris-section > .iris-container {padding:16px;gap:20px;}
+ #conteudo .intro-heading {gap:10px;}
+ #conteudo .intro-grid,#conteudo .features-grid,#conteudo .demo-grid,#conteudo .learning-grid,#conteudo .journey-steps {grid-template-columns:minmax(0,1fr);gap:12px;}
+ #conteudo :is(.intro-card,.feature-card,.demo-card,.learning-card,.plans-preview,.subscription-card,.news-entry,.tutorial-copy) {padding:16px;gap:12px;}
+ #conteudo .journey-step summary {grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto;align-items:center;min-height:48px;padding:14px 12px;}
+ #conteudo .journey-step p {padding:0 12px 14px;}
+ #conteudo .demo-real-figure {padding:8px;min-width:0;}
+ #conteudo .demo-real-figure figcaption {font-size:13px;overflow-wrap:anywhere;}
+ #conteudo .standalone-title {font-size:clamp(1.5rem,6vw,2rem);}
+ #conteudo .inner-hero h1 {font-size:clamp(1.85rem,7.5vw,2.6rem);}
+ #conteudo .demo-steps pre {max-width:100%;overflow:auto;}
+ .iris-footer-final .footer-main {grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+ .iris-footer-final .footer-identity {grid-column:1/-1;}
+ .iris-footer-final .footer-main nav a {display:flex;align-items:center;min-height:36px;overflow-wrap:anywhere;}
+ .iris-footer-final .footer-signature {flex-direction:column;gap:8px;}
+}
+@media(max-width:380px){#conteudo .values-flower {grid-template-columns:1fr;} .iris-footer-final .footer-main {grid-template-columns:1fr;}}
