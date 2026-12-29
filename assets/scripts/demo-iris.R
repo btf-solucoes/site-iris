@@ -7,7 +7,11 @@ print(anova(modelo_iris))
 library(ggplot2)
 
 grafico_iris <- ggplot(iris, aes(x = Species, y = Petal.Length, fill = Species)) +
-  geom_boxplot(width = 0.55, outlier.size = 2, colour = "#222222") +
+  geom_boxplot(width = 0.55, alpha = 0.25, outlier.shape = NA, colour = "#222222") +
+  # Observações individuais, sem duplicar os pontos extremos
+  geom_point(aes(fill = after_scale(scales::alpha(fill, 0.48))), shape = 21, colour = "black", stroke = 0.4, size = 2.3,
+             position = position_jitter(width = 0.17, height = 0, seed = 42),
+             alpha = 1) +
   scale_fill_manual(values = c(
     setosa = "#7355B2", versicolor = "#699480", virginica = "#6279B3"
   )) +
