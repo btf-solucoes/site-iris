@@ -133,3 +133,5 @@
 .iris-learning {background:radial-gradient(ellipse at 50% 42%,#35496b 0%,#253c58 38%,#171b32 85%);}
 .iris-learning .learning-card {position:relative;z-index:1;}
 @media(max-width:680px){.learning-art::before{filter:blur(24px);}}
+
+.demo-real-figure {margin:0 auto;width:min(100%,760px);padding:clamp(16px,3vw,32px);background:#fff;border:1px solid #c9dce4;border-radius:12px;box-shadow:0 10px 32px #365d7015;}.demo-real-figure img{display:block;width:100%;height:auto;}.demo-real-figure figcaption{font-size:.9rem;color:#435366;margin-top:16px;}.demo-real-figure a{color:#365d70;font-weight:600;}
