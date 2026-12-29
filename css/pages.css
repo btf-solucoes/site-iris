@@ -42,3 +42,14 @@
 #conteudo .inner-hero .iris-button{align-self:flex-start;}
 #conteudo .inner-hero .iris-lightwaves{position:absolute;right:0;top:0;width:65%;height:100%;z-index:0;pointer-events:none;mask-image:linear-gradient(90deg,transparent,#000 35%);}
 @media(max-width:760px){#conteudo .inner-hero .iris-container > :not(.iris-lightwaves){max-width:100%;}#conteudo .inner-hero .iris-lightwaves{width:100%;opacity:.3;mask-image:linear-gradient(90deg,transparent,#000 75%);}}
+
+/* Texto centralizado como nas capas originais; luzes ao fundo. */
+#conteudo > section.inner-hero.iris-dark > .iris-container {text-align:center;align-items:center;}
+#conteudo .inner-hero .iris-container > :not(.iris-lightwaves){max-width:900px;}
+#conteudo .inner-hero .iris-container > p:not(.iris-eyebrow){max-width:720px;}
+#conteudo .inner-hero .iris-button{align-self:center;}
+#conteudo .inner-hero .iris-lightwaves{width:100%;mask-image:linear-gradient(90deg,transparent,#000 25%,#000 85%,transparent);opacity:.8;filter:drop-shadow(0 0 4px #36cfff) drop-shadow(0 0 12px #168bdc);}
+#conteudo .inner-hero .iris-lightwaves path{stroke:#65dfff;}
+#conteudo .inner-hero .iris-lightwaves circle{fill:#a2efff;}
+#conteudo .inner-hero h1,#conteudo .inner-hero p{text-shadow:0 2px 16px #081827;}
+@media(max-width:760px){#conteudo .inner-hero .iris-lightwaves{opacity:.4;}#conteudo .inner-hero .iris-container > :not(.iris-lightwaves){max-width:100%;}}
