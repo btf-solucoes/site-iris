@@ -276,3 +276,17 @@ body:has(#conteudo > .iris-hero),#conteudo:has(> .iris-hero),#conteudo > .iris-s
 #conteudo > .iris-hero,#conteudo > .iris-section .intro-card,#conteudo > .iris-section .feature-card,#conteudo > .iris-section .demo-card,#conteudo > .iris-section .learning-card,#conteudo > .iris-section .journey-steps details,#conteudo > .iris-section .plans-preview,#conteudo > .iris-section .demo-real-figure {background:rgba(152,191,204,.22);}
 #conteudo > .iris-hero::after {background:linear-gradient(180deg,#e4edf1 0%,#e4edf1 28%,transparent 60%,transparent 84%,#e4edf1 100%);}
 @media(max-width:600px){#conteudo > .iris-hero::after {background:linear-gradient(180deg,#e4edf1 0%,#e4edf1 42%,transparent 67%,transparent 85%,#e4edf1 100%);}}
+
+/* Final canvas override: explicit section selectors supersede earlier gradients. */
+#conteudo > section.iris-section.iris-intro,
+#conteudo > section.iris-section.iris-journey,
+#conteudo > section.iris-section.iris-features,
+#conteudo > section.iris-section.iris-values,
+#conteudo > section.iris-section.iris-demo,
+#conteudo > section.iris-section.iris-learning,
+#conteudo > section.iris-section.iris-plans {
+ background:#f9fbfc; color:#171b32; padding-block:clamp(36px,5vw,72px);
+}
+#conteudo > section.iris-section .intro-heading h2 {color:#171b32;}
+#conteudo > section.iris-section .intro-heading .iris-eyebrow {color:#36566b;}
+#conteudo > section.iris-section .intro-heading p {color:#45566a;}
