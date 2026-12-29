@@ -47,3 +47,13 @@
 @media(max-width:900px) {
  #conteudo .hero-art img { mask-image:radial-gradient(ellipse 66% 67% at 50% 50%,#000 45%,transparent 85%); }
 }
+
+/* Fusão luminosa: preserva o PNG original e dissolve seu fundo escuro. */
+#conteudo .hero-art { isolation:auto; mix-blend-mode:screen; }
+#conteudo .hero-art::before { display:none; }
+#conteudo .hero-art img { filter:brightness(1.04) contrast(1.08); mask-image:radial-gradient(ellipse 65% 68% at 50% 50%,#000 38%,rgba(0,0,0,.85) 52%,transparent 78%); }
+@media(min-width:901px) {
+ #conteudo > .iris-hero { background:radial-gradient(ellipse at 77% 52%,#0b2337 0%,#091827 48%,#081321 100%); }
+ #conteudo .hero-art { width:78%; right:-12%; }
+ #conteudo > .iris-hero::after { background:linear-gradient(90deg,#081321 0%,#091827 24%,rgba(9,24,39,.88) 37%,rgba(9,24,39,.12) 58%,transparent 72%); }
+}
