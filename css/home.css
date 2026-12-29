@@ -174,3 +174,13 @@ body {background:#f9fbfc;}
 #conteudo .journey-step summary::after {color:#36566b;font-weight:700;}
 #conteudo .journey-step p {color:#36475b;}
 @media(max-width:520px){#conteudo .journey-step summary {grid-template-rows:auto auto auto;}}
+
+/* Essência: circuitos mais legíveis sobre o painel claro, sem alterar a flor. */
+#conteudo .values-flower {background:radial-gradient(ellipse at center,#65c6e34d,transparent 72%);}
+#conteudo .values-circuit {filter:drop-shadow(0 0 3px #48b9e6);opacity:1;}
+#conteudo .values-circuit :is(path,line,circle,polyline) {stroke:#4386a4;stroke-opacity:.85;}
+#conteudo .values-petal {background:radial-gradient(ellipse at 50% 100%,#245879 0%,transparent 70%),linear-gradient(145deg,#203a54,#101c30);border:1px solid #64c7e9;box-shadow:inset 0 0 18px #56c9ef25,0 0 16px #49b7df55;color:#fff;transition:box-shadow .25s,border-color .25s;}
+#conteudo .values-petal::after {opacity:.85;border-color:#71d8f777;}
+#conteudo .values-petal:hover {border-color:#c1f6ff;box-shadow:inset 0 0 24px #56c9ef44,0 0 24px #49b7df88;}
+#conteudo .values-center {background:radial-gradient(circle,#e5faff,#a3d9e9);border:2px solid #f0fcff;box-shadow:0 0 0 5px #65b7d34d,0 0 0 12px #65b7d326,0 0 35px #4dc8f088;}
+@media(prefers-reduced-motion:reduce){#conteudo .values-petal {transition:none;}}
