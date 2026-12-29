@@ -293,3 +293,5 @@ body > footer.iris-footer-final > .iris-container {background:radial-gradient(el
 .demo-research .demo-fields{gap:8px}
 .demo-research .demo-action{font-size:12px;padding:10px}
 @media(max-width:700px){.demo-question,.demo-hypothesis,.demo-prediction{padding:7px}.demo-research{padding:7px}.demo-planning{grid-template-columns:1fr}}
+
+.demo-model h2{font-size:20px;margin:0 0 12px}.demo-model-layout{display:grid;grid-template-columns:42px minmax(0,1fr);gap:18px}.demo-model-layout nav{display:flex;flex-direction:column;gap:7px}.demo-model-layout nav button,.demo-back{border:1px solid #c4d4da;background:#e4edf0;color:#171b32;border-radius:6px;padding:8px;cursor:pointer;font:inherit}.demo-model-layout nav button{height:42px;font-size:20px;font-weight:bold}.demo-model-layout nav button[aria-pressed=true]{background:#171b32;color:white}.demo-back{margin-bottom:12px}.demo-model-select{max-width:260px}.demo-model pre{white-space:pre-wrap;overflow-wrap:anywhere}.demo-model .demo-sub p{margin:8px 0}.demo-model .demo-action{max-width:260px}
