@@ -13,3 +13,7 @@
 #conteudo > section.inner-hero {background:#f9fbfc;padding-block:0;margin-top:24px;}
 #conteudo > section.inner-hero > .iris-container {background:radial-gradient(ellipse at 75% 25%,#426d89,#253c58 40%,#171b32 85%);border-radius:28px;color:#fff;padding:clamp(24px,4vw,48px);}
 @media(max-width:600px){#conteudo > section.inner-hero {margin-top:16px;}#conteudo > section.inner-hero > .iris-container {border-radius:20px;}}
+
+/* Impede qualquer fundo escuro externo, inclusive estilos herdados. */
+#conteudo > section.inner-hero.iris-dark {background:#f9fbfc !important;background-image:none !important;}
+#conteudo > section.inner-hero.iris-dark > .iris-container {background:radial-gradient(ellipse at 75% 25%,#426d89,#253c58 40%,#171b32 85%) !important;}
