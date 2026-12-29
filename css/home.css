@@ -28,3 +28,14 @@
 .journey-note { text-align:center; color:#c2dce4; font-size:.9rem; max-width:760px; margin-inline:auto; }
 @media(max-width:900px) { .journey-steps { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media(max-width:520px) { .journey-steps { grid-template-columns:1fr; } }
+
+/* Funcionalidades: símbolos vetoriais conceituais, sem dados simulados. */
+.iris-features { background:var(--iris-surface); }
+.iris-features .iris-stack { gap:clamp(24px,4vw,48px); }
+.features-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
+.feature-card { display:grid; align-content:start; gap:16px; padding:clamp(24px,3vw,36px); background:white; border:1px solid #dce5e9; border-radius:var(--iris-radius); }
+.feature-card svg { color:#527e91; background:#edf4f6; border-radius:10px; padding:8px; }
+.feature-card p { color:var(--iris-muted); font-size:1rem; }
+.features-link { align-self:center; text-align:center; }
+@media(max-width:900px) { .features-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:560px) { .features-grid { grid-template-columns:1fr; } }
