@@ -341,3 +341,16 @@ body:has(#conteudo > .iris-hero),#conteudo:has(> .iris-hero),#conteudo > .iris-s
 #conteudo > section.iris-section .learning-card a {color:#36566b;}
 #conteudo .feature-showcase details:not([open]) .feature-visual {display:none;}
 @media(max-width:600px){#conteudo > section.iris-section:is(.iris-intro,.iris-journey,.iris-features,.iris-values,.iris-demo,.iris-learning,.iris-plans){padding-block:24px;}}
+
+/* Stage 6: light product hero with a distinct cinematic technology artwork. */
+#conteudo > section.iris-hero {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;justify-content:normal;text-align:left;min-height:0;width:calc(100% - 32px);max-width:1440px;padding:clamp(28px,5vw,76px);gap:clamp(20px,4vw,60px);background:rgba(152,191,204,.22);border-radius:28px;box-shadow:none;color:#171b32;}
+#conteudo > section.iris-hero .hero-copy {width:100%;max-width:none;padding:0;margin:0;align-items:flex-start;text-align:left;gap:20px;}
+#conteudo > section.iris-hero h1 {font-size:clamp(2.8rem,5.7vw,6rem);line-height:1.02;letter-spacing:-.055em;}
+#conteudo > section.iris-hero .hero-copy .iris-actions {justify-content:flex-start;}
+#conteudo > section.iris-hero .hero-art {position:relative;inset:auto;width:100%;height:auto;margin:0;aspect-ratio:1.15;overflow:hidden;border-radius:24px;background:#071829;isolation:isolate;}
+#conteudo > section.iris-hero .hero-art img {width:100%;height:100%;object-fit:cover;object-position:center;mask-image:none;animation:none;}
+#conteudo > section.iris-hero .hero-art::before {display:none;}
+#conteudo > section.iris-hero::after {display:none;}
+#conteudo > section.iris-hero .hero-particles {opacity:.2;z-index:1;}
+#conteudo > section.iris-hero .hero-discover {position:static;grid-column:1/-1;justify-self:center;display:flex;align-items:center;gap:8px;}
+@media(max-width:850px){#conteudo > section.iris-hero {grid-template-columns:1fr;padding:28px 20px;text-align:center;}#conteudo > section.iris-hero .hero-copy {align-items:center;text-align:center;}#conteudo > section.iris-hero .hero-copy .iris-actions {justify-content:center;}#conteudo > section.iris-hero .hero-art {aspect-ratio:1672/941;}#conteudo > section.iris-hero h1 {font-size:clamp(2.7rem,9vw,4.5rem);}}
