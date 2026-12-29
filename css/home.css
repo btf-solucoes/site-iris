@@ -256,3 +256,7 @@ body > footer.iris-footer-final > .iris-container {background:radial-gradient(el
  #conteudo .values-circuit {display:block;opacity:.65;}
  #conteudo .values-petal::before {top:5px;left:7px;width:3px;height:3px;}
 }
+
+/* Contraste dos títulos sobre cartões escuros de aprendizagem. */
+#conteudo .learning-card {color:#f9fbfc;}
+#conteudo .learning-card :is(h2,h3,h4) {color:#ffffff;}
