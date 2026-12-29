@@ -1,3 +1,8 @@
+# Iris — Manual do Cientista
+# Exemplo: comprimento das pétalas por espécie (150 observações).
+# Execute no R ou RStudio. Instale os pacotes se necessário:
+# install.packages(c("ggplot2", "scales", "svglite"))
+
 # Análise de variância
 iris <- datasets::iris
 modelo_iris <- lm(Petal.Length ~ Species, data = iris)
@@ -26,6 +31,10 @@ grafico_iris <- ggplot(iris, aes(x = Species, y = Petal.Length, fill = Species))
         axis.ticks = element_line(linewidth = 0.3),
         legend.position = "none")
 
+print(grafico_iris)
+
+# Exportação vetorial do gráfico para publicação
+# O arquivo será salvo no diretório de trabalho (getwd()).
 ggsave("iris-comprimento-petala.svg", plot = grafico_iris,
        device = svglite::svglite, width = 6.2, height = 4.1, units = "in",
        bg = "white")
