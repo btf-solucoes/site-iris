@@ -125,3 +125,11 @@
 .footer-signature {display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid #98bfcc55;margin-top:32px;padding-top:20px;font-size:.85rem;}
 @media(max-width:760px){.footer-main{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media(max-width:420px){.footer-main{grid-template-columns:1fr;}}
+
+/* Segunda imagem autoral: iluminação integrada à seção de aprendizagem. */
+.learning-art {position:relative;max-width:960px;width:100%;margin-inline:auto;isolation:isolate;}
+.learning-art::before {content:"";position:absolute;inset:12% 8%;background:#719ce955;filter:blur(48px);z-index:-1;pointer-events:none;}
+.learning-art img {display:block;width:100%;height:auto;aspect-ratio:1672/1005;object-fit:contain;mask-image:radial-gradient(ellipse at center,#000 38%,#000 52%,transparent 83%);}
+.iris-learning {background:radial-gradient(ellipse at 50% 42%,#35496b 0%,#253c58 38%,#171b32 85%);}
+.iris-learning .learning-card {position:relative;z-index:1;}
+@media(max-width:680px){.learning-art::before{filter:blur(24px);}}
