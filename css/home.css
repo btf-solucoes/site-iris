@@ -229,3 +229,17 @@
  #conteudo > .iris-demo .demo-real-figure,
  #conteudo > .iris-learning .learning-art {position:relative;top:auto;}
 }
+
+/* Redesign: immersive opening, artwork fills the viewport behind the headline. */
+#conteudo > .iris-hero {display:flex;flex-direction:column;justify-content:flex-start;align-items:center;min-height:clamp(740px,108svh,1100px);padding:clamp(48px,8vh,100px) 0 80px;background:#050f20;overflow:hidden;}
+#conteudo > .iris-hero .hero-copy {gap:16px;z-index:3;}
+#conteudo > .iris-hero h1 {font-size:clamp(3.4rem,9vw,8rem);line-height:.96;letter-spacing:-.065em;}
+#conteudo > .iris-hero .hero-description {font-size:clamp(1rem,2vw,1.4rem);}
+#conteudo > .iris-hero .hero-art {position:absolute;inset:auto 0 0;width:100%;height:65%;margin:0;z-index:0;}
+#conteudo > .iris-hero .hero-art img {width:100%;height:100%;max-height:none;object-fit:cover;object-position:center 55%;aspect-ratio:auto;mask-image:linear-gradient(180deg,transparent,#000 24%,#000 82%,transparent);animation:none;}
+#conteudo > .iris-hero::after {content:"";position:absolute;inset:0;pointer-events:none;z-index:1;background:linear-gradient(180deg,#050f20 0%,#050f20 23%,#050f2088 43%,transparent 65%,#050f20 100%);}
+#conteudo > .iris-hero .hero-discover {position:absolute;bottom:24px;z-index:3;color:#c4e8f1;text-decoration:none;font-size:.85rem;display:grid;gap:8px;text-align:center;}
+#conteudo > .iris-hero .hero-discover span {font-size:1.5rem;}
+#conteudo > .iris-intro {background:linear-gradient(180deg,#050f20,#171b32 100px,#171b32 calc(100% - 100px),#29465f);color:#fff;}
+#conteudo > .iris-intro .intro-heading p,#conteudo > .iris-intro .intro-card p,#conteudo > .iris-intro .intro-link,#conteudo > .iris-intro .intro-number {color:#c4e8f1;}
+@media(max-width:600px){#conteudo > .iris-hero {min-height:760px;padding-top:56px;}#conteudo > .iris-hero h1 {font-size:clamp(3rem,12vw,5rem);}#conteudo > .iris-hero .hero-art {height:46%;}#conteudo > .iris-hero .hero-art img {object-fit:contain;}#conteudo > .iris-hero::after {background:linear-gradient(180deg,#050f20 0%,#050f20 35%,transparent 65%,#050f20 100%);}}
