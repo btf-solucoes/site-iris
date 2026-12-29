@@ -260,3 +260,19 @@ body > footer.iris-footer-final > .iris-container {background:radial-gradient(el
 /* Contraste dos títulos sobre cartões escuros de aprendizagem. */
 #conteudo .learning-card {color:#f9fbfc;}
 #conteudo .learning-card :is(h2,h3,h4) {color:#ffffff;}
+
+.iris-demo [hidden]{display:none!important}
+.iris-demo .demo-card{font:inherit;text-align:left;cursor:pointer;display:grid;align-content:start;gap:12px}
+.iris-demo .demo-card-title{font-size:1.35rem;font-weight:700;line-height:1.2}
+.iris-demo .demo-card-copy{font-size:.95rem;line-height:1.5}
+.iris-demo .demo-card[aria-pressed=true]{background:#171b32;color:white}
+.iris-demo .demo-card[aria-pressed=true] :is(.demo-tag,.demo-card-copy,.demo-card-title){color:#e5f4fa}
+.demo-research{background:white;border-radius:16px;padding:16px;font-size:14px;color:#171b32}
+.demo-research h3{font-size:16px;background:#dae8eb;border-radius:6px;padding:8px;margin:8px 0}
+.demo-sub{background:#e4edf0;border-radius:10px;padding:12px;min-width:0;margin:8px 0}
+.demo-field{background:white;border:1px solid #c4d4da;border-radius:6px;padding:10px;margin:6px 0 12px;overflow-wrap:anywhere}
+.demo-fields,.demo-planning{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.demo-planning{grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:stretch}
+.demo-action{display:block;background:#253951;color:white;border:0;border-radius:8px;padding:12px;width:100%;text-align:left;font:inherit;cursor:pointer;margin:8px 0}
+@media(max-width:700px){.demo-planning{grid-template-columns:1fr}.demo-research{padding:10px}}
+@media(max-width:420px){.demo-fields{grid-template-columns:1fr}}
