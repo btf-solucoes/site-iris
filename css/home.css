@@ -39,3 +39,12 @@
 .features-link { align-self:center; text-align:center; }
 @media(max-width:900px) { .features-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media(max-width:560px) { .features-grid { grid-template-columns:1fr; } }
+
+.iris-values { background:radial-gradient(ellipse at center,#253b50,#171B32 75%); }
+.iris-values .intro-heading .iris-eyebrow { color:var(--iris-blue); }
+.values-flower { position:relative; width:min(100%,740px); height:520px; margin:24px auto 0; }
+.values-center,.values-petal { position:absolute; display:grid; place-items:center; text-align:center; padding:20px; }
+.values-center { left:50%; top:50%; transform:translate(-50%,-50%); width:150px; height:150px; border-radius:50%; background:#98BFCC; color:#171B32; font-weight:700; z-index:2; box-shadow:0 0 40px #98bfcc44; }
+.values-petal { width:200px; min-height:110px; border:1px solid #98bfcc88; background:#98bfcc14; border-radius:48% 48% 40% 40%; font-weight:600; transform:translate(-50%,-50%); }
+.petal-1 {left:50%;top:12%;}.petal-2 {left:80%;top:31%;}.petal-3 {left:80%;top:69%;}.petal-4 {left:50%;top:88%;}.petal-5 {left:20%;top:69%;}.petal-6 {left:20%;top:31%;}
+@media(max-width:700px) { .values-flower {height:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;} .values-center,.values-petal {position:static;transform:none;width:auto;min-height:90px;border-radius:16px;} .values-center {grid-column:1/-1;height:auto;} }
