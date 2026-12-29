@@ -350,3 +350,31 @@ body > footer.iris-footer-final > .iris-container {background:radial-gradient(el
  #conteudo .values-tech-panel .values-petal::before {top:6px;left:8px;}
  #conteudo .values-tech-panel .values-petal::after {inset:4px;border-radius:12px 3px;}
 }
+
+/* Mobile compacto: preserva integralmente o desktop. */
+@media(max-width:600px){
+ #conteudo > .iris-hero{padding:22px 0 6px;min-height:0;margin-top:10px;}
+ #conteudo .hero-copy{width:100%;padding-inline:14px;gap:10px;}
+ #conteudo .hero-copy .iris-eyebrow{font-size:10px;letter-spacing:.09em;}
+ #conteudo .hero-copy h1{font-size:clamp(25px,7.3vw,34px);line-height:1.12;}
+ #conteudo .hero-description{font-size:14px;line-height:1.45;margin:0;}
+ #conteudo .hero-copy .iris-actions{gap:8px;max-width:320px;margin-inline:auto;}
+ #conteudo .hero-copy .iris-button{font-size:13px;padding:10px 14px;min-height:44px;}
+ #conteudo .hero-art{margin-top:0;width:100%;max-width:420px;}
+ #conteudo .hero-art img{max-height:240px;object-fit:contain;}
+ #conteudo > section.iris-section > .iris-container{padding:12px;gap:14px;}
+ #conteudo .iris-demo .demo-research{font-size:12px;padding:8px;}
+ #conteudo .iris-demo .demo-model h2{font-size:17px;margin-bottom:8px;}
+ #conteudo .iris-demo .demo-model-layout{gap:8px;}
+ #conteudo .iris-demo .demo-model-layout nav{gap:5px;}
+ #conteudo .iris-demo .demo-model-layout nav button{width:44px;height:44px;padding:4px;font-size:17px;}
+ #conteudo .iris-demo .demo-sub{padding:8px;margin:6px 0;}
+ #conteudo .iris-demo .demo-field{font-size:12px;padding:7px;margin:4px 0 8px;}
+ #conteudo .iris-demo .demo-model .demo-sub p{margin:4px 0;overflow-wrap:anywhere;}
+ #conteudo .iris-demo .demo-back{font-size:12px;min-height:44px;margin-bottom:8px;}
+ #conteudo .iris-demo .demo-action{font-size:12px;padding:8px;min-height:44px;}
+ #conteudo .iris-demo .demo-card{min-height:0;padding:10px;}
+ #conteudo > section.inner-hero.iris-dark > .iris-container{padding:22px 14px;gap:10px;text-align:center;align-items:center;}
+ #conteudo .inner-hero h1{font-size:clamp(25px,7.3vw,34px);line-height:1.15;}
+ #conteudo .inner-hero p:not(.iris-eyebrow){font-size:14px;line-height:1.45;}
+}
