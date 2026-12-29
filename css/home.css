@@ -276,3 +276,20 @@ body > footer.iris-footer-final > .iris-container {background:radial-gradient(el
 .demo-action{display:block;background:#253951;color:white;border:0;border-radius:8px;padding:12px;width:100%;text-align:left;font:inherit;cursor:pointer;margin:8px 0}
 @media(max-width:700px){.demo-planning{grid-template-columns:1fr}.demo-research{padding:10px}}
 @media(max-width:420px){.demo-fields{grid-template-columns:1fr}}
+
+/* Hierarquia do método científico: pergunta > hipótese > predição. */
+.demo-research{padding:12px;background:#fff}
+.demo-question,.demo-hypothesis,.demo-prediction{border:1px solid #bdcfd5;border-radius:9px;padding:12px;min-width:0}
+.demo-question{background:#f4f8f9}
+.demo-hypothesis{background:#e6eff1;margin-top:12px}
+.demo-prediction{background:#f1f6f7;margin-top:12px}
+.demo-research h3{margin:0 0 8px;padding:7px 9px;font-size:14px}
+.demo-question>h3{background:#c8dce1}
+.demo-hypothesis>h3{background:#d0e2e6}
+.demo-prediction>h3{background:#d9e8eb}
+.demo-planning{gap:12px;margin-top:12px}
+.demo-planning>.demo-sub{border:1px solid #c4d4da;background:#e4edf0;margin:0;padding:10px}
+.demo-research .demo-field{padding:8px;margin:5px 0 10px;font-size:13px;line-height:1.45}
+.demo-research .demo-fields{gap:8px}
+.demo-research .demo-action{font-size:12px;padding:10px}
+@media(max-width:700px){.demo-question,.demo-hypothesis,.demo-prediction{padding:7px}.demo-research{padding:7px}.demo-planning{grid-template-columns:1fr}}
