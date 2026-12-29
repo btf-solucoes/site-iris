@@ -160,3 +160,21 @@
  #conteudo > .iris-intro,#conteudo > .iris-features,#conteudo > .iris-demo,#conteudo > .iris-plans { background:linear-gradient(180deg,#29465f 0,#f9fbfc 76px,#f9fbfc calc(100% - 76px),#29465f 100%); }
  #conteudo > .iris-journey,#conteudo > .iris-values,#conteudo > .iris-learning { background:radial-gradient(ellipse at center,#31536e,transparent 65%),linear-gradient(180deg,#29465f,#171b32 76px,#171b32 calc(100% - 76px),#29465f); }
 }
+
+/* 11.3 — Editorial product-first layout, home only. */
+#conteudo > .iris-intro .intro-grid,
+#conteudo > .iris-features .features-grid,
+#conteudo > .iris-demo .demo-grid { gap:0 clamp(24px,4vw,56px); }
+#conteudo > .iris-intro .intro-card,
+#conteudo > .iris-features .feature-card,
+#conteudo > .iris-demo .demo-card { background:transparent; border:0; border-radius:0; box-shadow:none; padding:28px 0; border-top:1px solid #98bfcc; }
+#conteudo > .iris-intro .intro-number { border:0; padding:0; }
+#conteudo > .iris-features .feature-card svg { background:transparent; padding:0; border-radius:0; }
+#conteudo > .iris-section .intro-heading h2 { font-size:clamp(2rem,5vw,4.4rem); letter-spacing:-.045em; text-wrap:balance; }
+#conteudo > .iris-learning .learning-card { background:transparent; border:0; border-top:1px solid #98bfcc88; border-radius:0; box-shadow:none; padding:28px 0; }
+#conteudo > .iris-plans .plans-preview { background:transparent; border:0; box-shadow:none; padding:clamp(16px,3vw,40px) 0; }
+#conteudo > .iris-demo .demo-real-figure { width:min(100%,980px); border:0; box-shadow:0 24px 70px #365d7020; }
+@media(max-width:700px) {
+ #conteudo > .iris-section .intro-heading h2 { font-size:clamp(1.85rem,7vw,2.75rem); }
+ #conteudo > .iris-intro .intro-card,#conteudo > .iris-features .feature-card,#conteudo > .iris-demo .demo-card { padding:22px 0; }
+}
