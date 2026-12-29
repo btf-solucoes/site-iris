@@ -160,3 +160,8 @@ body {background:#f9fbfc;}
  border-radius:28px;
 }
 @media(max-width:600px){#conteudo > .iris-hero {border-radius:20px;}}
+
+/* Espaçamento externo uniforme entre painéis, sem alterar conteúdo interno. */
+#conteudo > section.iris-section {padding-block:0;margin-block:24px 0;}
+#conteudo > section.iris-section:last-child {margin-bottom:24px;}
+@media(max-width:600px){#conteudo > section.iris-section {margin-top:16px;}#conteudo > section.iris-section:last-child {margin-bottom:16px;}}
