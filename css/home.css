@@ -241,3 +241,18 @@ body > footer.iris-footer-final > .iris-container {background:radial-gradient(el
  .iris-footer-final .footer-signature {flex-direction:column;gap:8px;}
 }
 @media(max-width:380px){#conteudo .values-flower {grid-template-columns:1fr;} .iris-footer-final .footer-main {grid-template-columns:1fr;}}
+
+/* Flor radial compacta: núcleo e seis princípios preservados em telas estreitas. */
+@media(max-width:850px){
+ #conteudo .values-flower {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,auto);gap:10px 8px;position:relative;max-width:520px;margin:8px auto 0;align-items:center;}
+ #conteudo .values-center {grid-area:3/1/4/3;justify-self:center;width:104px;height:104px;min-height:0;border-radius:50%;font-size:15px;padding:8px;}
+ #conteudo .values-petal {min-height:72px;padding:12px 8px;font-size:clamp(11px,3.2vw,15px);line-height:1.35;border-radius:24px 10px;overflow-wrap:normal;}
+ #conteudo .petal-1 {grid-area:1/1/2/3;width:60%;justify-self:center;}
+ #conteudo .petal-2 {grid-area:2/2;}
+ #conteudo .petal-3 {grid-area:4/2;}
+ #conteudo .petal-4 {grid-area:5/1/6/3;width:70%;justify-self:center;}
+ #conteudo .petal-5 {grid-area:4/1;}
+ #conteudo .petal-6 {grid-area:2/1;}
+ #conteudo .values-circuit {display:block;opacity:.65;}
+ #conteudo .values-petal::before {top:5px;left:7px;width:3px;height:3px;}
+}
