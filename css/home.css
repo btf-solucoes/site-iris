@@ -297,3 +297,25 @@ body > footer.iris-footer-final > .iris-container {background:radial-gradient(el
 .demo-model h2{font-size:20px;margin:0 0 12px}.demo-model-layout{display:grid;grid-template-columns:42px minmax(0,1fr);gap:18px}.demo-model-layout nav{display:flex;flex-direction:column;gap:7px}.demo-model-layout nav button,.demo-back{border:1px solid #c4d4da;background:#e4edf0;color:#171b32;border-radius:6px;padding:8px;cursor:pointer;font:inherit}.demo-model-layout nav button{height:42px;font-size:20px;font-weight:bold}.demo-model-layout nav button[aria-pressed=true]{background:#171b32;color:white}.demo-back{margin-bottom:12px}.demo-model-select{max-width:260px}.demo-model pre{white-space:pre-wrap;overflow-wrap:anywhere}.demo-model .demo-sub p{margin:8px 0}.demo-model .demo-action{max-width:260px}
 
 #conteudo .iris-demo .demo-grid{grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}#conteudo .iris-demo .demo-card{min-width:0;height:100%;overflow-wrap:anywhere}#conteudo .iris-demo .demo-card-title{font-size:1.15rem}@media(max-width:850px){#conteudo .iris-demo .demo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:420px){#conteudo .iris-demo .demo-grid{grid-template-columns:1fr}}
+
+/* Demonstração: adaptação para toque e telas estreitas. */
+@media(max-width:700px){
+ #conteudo .iris-demo .demo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;order:-1}
+ #conteudo .iris-demo .intro-heading{order:-2}
+ #conteudo .iris-demo .demo-card{padding:12px;gap:6px;min-height:100px}
+ #conteudo .iris-demo .demo-card-title{font-size:14px}
+ #conteudo .iris-demo .demo-card-copy{font-size:12px}
+ #conteudo .iris-demo .demo-tag{font-size:11px;white-space:normal}
+ .demo-research,.demo-question,.demo-hypothesis,.demo-prediction,.demo-planning>.demo-sub{padding:7px;min-width:0}
+ .demo-research .demo-fields{grid-template-columns:1fr}
+ .demo-research .demo-field{font-size:12px;overflow-wrap:anywhere}
+ .demo-research .demo-action{min-height:44px;max-width:none}
+ .demo-model-layout{grid-template-columns:minmax(0,1fr);gap:10px}
+ .demo-model-layout nav{flex-direction:row;flex-wrap:wrap}
+ .demo-model-layout nav button{min-width:44px;min-height:44px}
+ .demo-model-select{max-width:none}
+ .iris-demo .demo-real-figure{min-width:0;margin-inline:0;padding:8px}
+ .iris-demo .demo-real-figure img{width:100%;max-width:100%;height:auto;object-fit:contain}
+ .iris-demo .demo-real-figure figcaption{font-size:12px;overflow-wrap:anywhere}
+}
+@media(max-width:350px){#conteudo .iris-demo .demo-grid{grid-template-columns:1fr}}
