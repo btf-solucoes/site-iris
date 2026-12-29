@@ -1,0 +1,24 @@
+/* Identidade visual — valores iniciais para aprovação */
+:root {
+  --iris-navy: #171B32;
+  --iris-blue: #98BFCC;
+  --iris-white: #ffffff;
+  --iris-surface: #F9FBFC;
+  --iris-text: #171B32;
+  --iris-muted: #526071;
+  --iris-font: "Montserrat", Arial, sans-serif;
+  --iris-hero: clamp(2.75rem, 7vw, 6rem);
+  --iris-heading: clamp(2rem, 4.5vw, 3.75rem);
+  --iris-subheading: clamp(1.25rem, 2vw, 1.75rem);
+  --iris-body: clamp(1rem, 1.3vw, 1.125rem);
+  --iris-space-1: 4px;
+  --iris-space-2: 8px;
+  --iris-space-3: 16px;
+  --iris-space-4: 24px;
+  --iris-space-5: 48px;
+  --iris-section: clamp(64px, 10vw, 144px);
+  --iris-container: 1280px;
+  --iris-radius: 12px;
+  --iris-pill: 999px;
+  --iris-transition: 220ms ease;
+}
