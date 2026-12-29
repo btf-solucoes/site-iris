@@ -196,3 +196,23 @@
  #conteudo > .iris-learning .learning-grid {grid-column:1;grid-row:2;grid-template-columns:1fr;}
  #conteudo > .iris-learning .learning-art {grid-column:2;grid-row:1 / span 2;}
 }
+
+/* 11.5 — Product imagery as the focal point; continuous ambient lighting. */
+#conteudo > .iris-learning {background:radial-gradient(ellipse at 78% 48%,#405b83 0%,#253c58 28%,transparent 62%),linear-gradient(180deg,#29465f,#171b32 100px,#171b32 calc(100% - 100px),#29465f);}
+#conteudo > .iris-learning .learning-art {width:100%;max-width:none;}
+#conteudo > .iris-learning .learning-art img {mask-image:radial-gradient(ellipse at center,#000 40%,#000 57%,transparent 84%);}
+#conteudo > .iris-learning .learning-art::before {inset:18% 12%;background:#8aa9ff55;filter:blur(56px);}
+#conteudo > .iris-values .values-flower {background:radial-gradient(ellipse at center,#55bce744,transparent 73%);}
+#conteudo > .iris-values .values-circuit {filter:drop-shadow(0 0 7px #73dfff);}
+@media(min-width:960px) {
+ #conteudo > .iris-learning .learning-art {width:112%;margin-left:-6%;margin-right:-6%;}
+ #conteudo > .iris-learning .learning-art img {aspect-ratio:1672/1005;}
+}
+@media(max-width:700px) {
+ #conteudo > .iris-learning {background:radial-gradient(ellipse at 50% 55%,#35496b,transparent 65%),linear-gradient(180deg,#29465f,#171b32 76px,#171b32 calc(100% - 76px),#29465f);}
+ #conteudo > .iris-learning .learning-art::before {filter:blur(24px);}
+}
+@media(prefers-reduced-motion:no-preference) {
+ #conteudo > .iris-values .values-circuit {animation:iris-circuit-light 6s ease-in-out infinite alternate;}
+ @keyframes iris-circuit-light {from{opacity:.72}to{opacity:1}}
+}
