@@ -394,3 +394,29 @@ body > footer.iris-footer-final > .iris-container {background:radial-gradient(el
 #conteudo :is(.intro-card,.feature-card,.demo-card) {box-shadow:0 6px 20px #365d700d;}
 #conteudo .iris-demo .demo-card[aria-pressed=true] {border-color:var(--iris-blue);box-shadow:0 8px 24px #171b3226;}
 #conteudo .iris-demo .demo-card:focus-visible {outline-offset:3px;}
+
+/* Responsividade real: preservar composição e legibilidade, sem escala global. */
+@media (min-width:480px) and (max-width:760px) {
+ #conteudo :is(.intro-grid,.features-grid,.learning-grid,.journey-steps) {grid-template-columns:repeat(2,minmax(0,1fr));}
+ #conteudo .learning-showcase .learning-grid {grid-template-columns:minmax(0,1fr);}
+}
+@media (max-width:600px) {
+ #conteudo > .iris-hero {min-height:0;padding:clamp(140px,42vw,220px) 0 24px;}
+ #conteudo .hero-copy h1 {font-size:clamp(1.75rem,7.3vw,2.125rem);}
+ #conteudo .hero-description {font-size:1rem;line-height:1.55;}
+ #conteudo .hero-copy .iris-eyebrow {font-size:.75rem;}
+ #conteudo .hero-copy .iris-button {font-size:.875rem;}
+ #conteudo .iris-demo .demo-card-title {font-size:1rem;}
+ #conteudo .iris-demo .demo-card-copy {font-size:.875rem;}
+ #conteudo .iris-demo .demo-tag {font-size:.75rem;}
+ #conteudo .iris-demo .demo-card {min-height:44px;}
+ #conteudo .iris-demo :is(.demo-field,.demo-action,.demo-back) {font-size:.875rem;}
+ #conteudo .iris-demo .demo-real-figure figcaption {font-size:.875rem;}
+ #conteudo .values-tech-panel .values-petal {font-size:clamp(.8125rem,3.4vw,.9375rem);min-height:84px;}
+ #conteudo .values-tech-panel .values-flower {grid-template-columns:repeat(2,minmax(0,1fr));}
+ #conteudo .values-tech-panel :is(.petal-1,.petal-4) {width:90%;}
+ .iris-footer-final .footer-main nav a {min-height:44px;}
+}
+@media (max-width:350px) {
+ #conteudo .iris-demo .demo-grid {grid-template-columns:minmax(0,1fr);}
+}
