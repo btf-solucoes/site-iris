@@ -1,4 +1,4 @@
-.iris-hero { position:relative; isolation:isolate; overflow:hidden; min-height:calc(100svh - 80px); display:grid; align-content:center; text-align:center; padding:clamp(40px,6vw,80px) 0 24px; background:radial-gradient(ellipse at 50% 68%,#253758 0%,#171B32 52%,#101323 100%); color:white; }
+.iris-hero { position:relative; isolation:isolate; overflow:hidden; min-height:calc(100svh - 80px); display:grid; align-content:center; text-align:center; padding:clamp(40px,6vw,80px) 0 24px; background:radial-gradient(ellipse at 50% 70%,#102c49 0%,#071829 48%,#050f20 100%); color:white; }
 .hero-copy { position:relative; z-index:2; align-items:center; gap:20px; }
 .hero-copy h1 { max-width:1000px; }
 .hero-copy p:not(.iris-eyebrow) { color:#c2dce4; }
@@ -6,11 +6,8 @@
 .hero-art { position:relative; width:min(850px,95%); margin:0 auto; }
 .hero-art img { display:block; width:100%; max-height:54vh; object-fit:contain; filter:drop-shadow(0 0 25px #668fca66); animation:iris-glow 7s ease-in-out infinite alternate; }
 .hero-particles { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; z-index:-1; }
-@keyframes iris-glow { from { opacity:.83; transform:scale(.98); } to { opacity:1; transform:scale(1.02); } }
-@media(prefers-reduced-motion:reduce) { .hero-art img { animation:none; } }
 
 /* Integra a fotografia conceitual ao fundo sem cortar a flor. */
-.iris-hero { background:radial-gradient(ellipse at 50% 70%,#102c49 0%,#071829 48%,#050f20 100%); }
 .hero-art { width:min(980px,100%); isolation:isolate; }
 .hero-art img { width:100%; height:auto; max-height:none; aspect-ratio:1672/941; object-fit:contain; filter:none; mask-image:radial-gradient(ellipse 69% 70% at 50% 48%,#000 55%,transparent 100%); animation:iris-glow 9s ease-in-out infinite alternate; }
 .hero-art::before { content:""; position:absolute; inset:12% 18%; z-index:-1; background:radial-gradient(ellipse,#1685cf33,transparent 70%); filter:blur(24px); pointer-events:none; }
@@ -34,7 +31,7 @@
 
 /* Capa editorial: imagem original integrada ao fundo, sem recortar a flor. */
 @media(min-width:901px) {
- #conteudo > .iris-hero { display:flex; align-items:center; min-height:clamp(520px,76svh,760px); padding:clamp(36px,5vw,76px); text-align:left; background:radial-gradient(ellipse at 78% 52%,#102c49 0%,#091827 48%,#081321 100%); }
+ #conteudo > .iris-hero { display:flex; align-items:center; min-height:clamp(520px,76svh,760px); padding:clamp(36px,5vw,76px); text-align:left; background:radial-gradient(ellipse at 77% 52%,#0b2337 0%,#091827 48%,#081321 100%); }
  #conteudo .hero-copy { width:51%; margin:0; align-items:flex-start; gap:20px; }
  #conteudo .hero-copy h1 { font-size:clamp(2.5rem,4.2vw,4.5rem); text-wrap:balance; }
  #conteudo .hero-description { max-width:580px; }
@@ -53,7 +50,6 @@
 #conteudo .hero-art::before { display:none; }
 #conteudo .hero-art img { filter:brightness(1.04) contrast(1.08); mask-image:radial-gradient(ellipse 65% 68% at 50% 50%,#000 38%,rgba(0,0,0,.85) 52%,transparent 78%); }
 @media(min-width:901px) {
- #conteudo > .iris-hero { background:radial-gradient(ellipse at 77% 52%,#0b2337 0%,#091827 48%,#081321 100%); }
  #conteudo .hero-art { width:78%; right:-12%; }
  #conteudo > .iris-hero::after { background:linear-gradient(90deg,#081321 0%,#091827 24%,rgba(9,24,39,.88) 37%,rgba(9,24,39,.12) 58%,transparent 72%); }
 }
