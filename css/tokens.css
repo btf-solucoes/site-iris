@@ -1,9 +1,11 @@
-/* Identidade visual — valores iniciais para aprovação */
+/* Design System Iris — identidade e valores existentes. */
 :root {
+  /* 1. Identidade e valores primitivos */
   --iris-navy: #171B32;
   --iris-blue: #98BFCC;
   --iris-white: #ffffff;
   --iris-surface: #F9FBFC;
+  /* 2. Tokens semânticos (nomes existentes preservados) */
   --iris-text: #171B32;
   --iris-muted: #526071;
   --iris-font: "Montserrat", Arial, sans-serif;
@@ -21,4 +23,17 @@
   --iris-radius: 12px;
   --iris-pill: 999px;
   --iris-transition: 220ms ease;
+  --iris-border: #dce5e9;
+  --iris-focus: #527e91;
+  --iris-focus-width: 3px;
+  --iris-focus-offset: 4px;
+  /* 3. Valores de componentes compartilhados */
+  --iris-button-min-height: 48px;
+  --iris-button-padding-y: 12px;
+  --iris-button-padding-x: 24px;
+  --iris-button-weight: 600;
+  --iris-button-hover-offset: -2px;
+  --iris-button-disabled-opacity: .5;
+  --iris-eyebrow-size: .75rem;
+  --iris-eyebrow-tracking: .16em;
 }
