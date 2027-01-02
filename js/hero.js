@@ -8,10 +8,11 @@
   let w=0,h=0,frame=0,last=0,elapsed=0,visible=true,points=[];
   function resize() {
     w=canvas.clientWidth; h=canvas.clientHeight;
-    const dpr=Math.min(devicePixelRatio||1,2);
+    const compact=w<=600;
+    const dpr=Math.min(devicePixelRatio||1,compact?1.5:2);
     canvas.width=Math.round(w*dpr); canvas.height=Math.round(h*dpr);
     ctx.setTransform(dpr,0,0,dpr,0,0);
-    const count=Math.min(75,Math.max(18,Math.round(w*h/18000)));
+    const count=Math.min(compact?36:75,Math.max(18,Math.round(w*h/18000)));
     points=Array.from({length:count},()=>({x:Math.random(),y:Math.random(),r:.45+Math.random()*1.2,s:3+Math.random()*8,phase:Math.random()*Math.PI*2}));
   }
   function stop(){if(frame) cancelAnimationFrame(frame);frame=0;last=0;}
