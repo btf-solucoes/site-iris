@@ -1,0 +1,24 @@
+/* Refinamento experimental: somente acabamento, sem alterar composição ou imagens. */
+#conteudo > section.iris-section {margin-top:clamp(24px,3.5vw,48px)}
+#conteudo > section.iris-section > .iris-container:not(.standalone-title) {background:linear-gradient(145deg,#eaf3f6,#e2edf1);box-shadow:0 8px 28px #171b3207;border-radius:28px}
+#conteudo > section.iris-section > h2.standalone-title {letter-spacing:-.045em;margin-bottom:18px}
+#conteudo .intro-heading {gap:14px}
+#conteudo .intro-heading > p:last-child {line-height:1.7}
+#conteudo .hero-copy h1 {letter-spacing:-.045em;line-height:1.1}
+#conteudo .hero-description {line-height:1.7}
+#conteudo .hero-copy .iris-button--primary {box-shadow:0 4px 20px #98bfcc24}
+#conteudo :is(.intro-card,.feature-card,.demo-card,.journey-step,.plans-preview) {border-radius:16px;border-color:#cddfe5;box-shadow:0 4px 16px #171b3208}
+#conteudo .iris-demo .demo-card[aria-pressed=true] {border-color:#98bfcc;box-shadow:0 5px 18px #171b321c}
+#conteudo .demo-real-figure {border-radius:18px;box-shadow:0 6px 22px #171b320a}
+#conteudo .learning-showcase .learning-card {border-radius:16px;box-shadow:0 4px 16px #08132126}
+#conteudo .feature-card svg {border-radius:12px}
+#conteudo .iris-button {transition:background 180ms ease,transform 180ms ease}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){#conteudo .iris-button:hover{transform:translateY(-1px)}}
+@media(max-width:600px){
+ #conteudo > section.iris-section {margin-top:20px}
+ #conteudo > section.iris-section > .iris-container:not(.standalone-title){border-radius:20px;padding:14px;gap:16px}
+ #conteudo .hero-description {line-height:1.6}
+ #conteudo .intro-heading {gap:10px}
+ #conteudo > section.iris-section > h2.standalone-title {margin-bottom:12px}
+ #conteudo :is(.intro-card,.feature-card,.demo-card,.journey-step,.plans-preview){border-radius:12px}
+}
