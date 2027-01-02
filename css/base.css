@@ -11,7 +11,7 @@ img,video,svg { max-width: 100%; }
 img,video { height: auto; }
 a { color: inherit; }
 button,input,textarea,select { font: inherit; }
-:focus-visible { outline: 3px solid #527e91; outline-offset: 4px; }
+:focus-visible { outline: var(--iris-focus-width) solid var(--iris-focus); outline-offset: var(--iris-focus-offset); }
 .iris-container { width: min(var(--iris-container), calc(100% - 2 * var(--iris-space-4))); margin-inline: auto; }
 .iris-section { padding-block: var(--iris-section); }
 .iris-dark { background: var(--iris-navy); color: var(--iris-white); }
