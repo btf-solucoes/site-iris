@@ -25,3 +25,10 @@
 .footer-grid > p { color:var(--iris-blue); }
 
 .site-nav a[aria-current="page"],.site-nav details.has-current>summary{color:#c4e8f1;text-decoration:underline;text-underline-offset:6px;}.site-header a:focus-visible,.site-header summary:focus-visible,.site-header button:focus-visible,.site-footer a:focus-visible{outline:2px solid #c4e8f1;outline-offset:4px;}
+
+@media(max-width:1050px) {
+ .nav-toggle {min-width:44px;min-height:44px;cursor:pointer;}
+ .site-nav nav :is(a,summary) {min-height:44px;display:flex;align-items:center;}
+ .site-nav nav > :is(a,details) {width:100%;}
+ .nav-dropdown {max-width:100%;}
+}
