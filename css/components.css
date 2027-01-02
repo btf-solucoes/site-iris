@@ -1,11 +1,11 @@
 /* Componentes compartilhados */
-.iris-button { display: inline-flex; align-items: center; justify-content: center; gap: var(--iris-space-2); min-height: 48px; padding: 12px 24px; border: 1px solid transparent; border-radius: var(--iris-pill); font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; transition: background var(--iris-transition), transform var(--iris-transition); }
+.iris-button { display: inline-flex; align-items: center; justify-content: center; gap: var(--iris-space-2); min-height: var(--iris-button-min-height); padding: var(--iris-button-padding-y) var(--iris-button-padding-x); border: 1px solid transparent; border-radius: var(--iris-pill); font: inherit; font-weight: var(--iris-button-weight); text-decoration: none; cursor: pointer; transition: background var(--iris-transition), transform var(--iris-transition); }
 .iris-button--primary { background: var(--iris-blue); color: var(--iris-navy); }
 .iris-button--outline { border-color: currentColor; background: transparent; color: inherit; }
-.iris-button:hover { transform: translateY(-2px); }
-.iris-button:disabled { opacity: .5; cursor: not-allowed; transform: none; }
-.iris-card { border: 1px solid #dce5e9; border-radius: var(--iris-radius); background: var(--iris-white); color: var(--iris-text); padding: var(--iris-space-4); }
-.iris-eyebrow { font-size: .75rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
+.iris-button:hover { transform: translateY(var(--iris-button-hover-offset)); }
+.iris-button:disabled { opacity: var(--iris-button-disabled-opacity); cursor: not-allowed; transform: none; }
+.iris-card { border: 1px solid var(--iris-border); border-radius: var(--iris-radius); background: var(--iris-white); color: var(--iris-text); padding: var(--iris-space-4); }
+.iris-eyebrow { font-size: var(--iris-eyebrow-size); font-weight: 600; letter-spacing: var(--iris-eyebrow-tracking); text-transform: uppercase; }
 .iris-dark .iris-eyebrow { color: var(--iris-blue); }
 .iris-stack { display: flex; flex-direction: column; gap: var(--iris-space-3); }
 .iris-actions { display: flex; flex-wrap: wrap; gap: var(--iris-space-3); align-items: center; }
